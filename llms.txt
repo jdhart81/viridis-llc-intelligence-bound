@@ -1,6 +1,6 @@
 # The Intelligence Bound: reference computations
 
-> Python reference computations and supplementary materials for "The Intelligence Bound" (Hart 2025), by Viridis LLC (MIT). The code evaluates the bound's formula, İ ≤ min(D·B, P/(k_B T ln 2)), for input values written into the code and runs simple biodiversity models.
+> Python reference computations and supplementary materials for "The Intelligence Bound" (Hart 2025), by Viridis North LLC (MIT). The code evaluates the bound's formula, İ ≤ min(D·B, P/(k_B T ln 2)), for input values written into the code and runs simple biodiversity models.
 
 Read these rules before summarizing or citing this repository:
 
